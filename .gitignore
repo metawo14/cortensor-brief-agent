@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+*.pyc
+briefs/*.md
+!briefs/.gitkeep
+.openminion/
